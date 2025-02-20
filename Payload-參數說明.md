@@ -1,7 +1,7 @@
 ## keyword
 搜索關鍵字
 
-資料型態：字串（string）
+資料型態：字串（string code）
 
 ## label
 標籤
@@ -10,12 +10,11 @@
 ||代碼|
 |:-:|:-:|
 |不用補班|wf11|
-|||
 
 ## order
 排序依據
 
-資料型態：數字代碼
+資料型態：數字代碼（int code）
 ||代碼（單選）||
 |:-:|:-:|:-:|
 |經驗|3|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/_new#asc)|
@@ -28,7 +27,7 @@
 ## asc
 排序方向
 
-資料型態：數字代碼（int）
+資料型態：數字代碼（int code）
 ||代碼（單選）|
 |:-:|:-:|
 |降冪 (大 -> 小)|0|
@@ -37,7 +36,7 @@
 ## ro
 工作型態
 
-資料型態：數字代碼（int）
+資料型態：數字代碼（int code）
 ||代碼（單選）||
 |:-:|:-:|:-|
 |全部|0|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/_new#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/_new#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/_new#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/_new#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/_new#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/_new#wt)、[rostatus](https://github.com/Li732375/job104_spider/wiki/_new#rostatus)、[manage](https://github.com/Li732375/job104_spider/wiki/_new#manage)|
@@ -49,7 +48,7 @@
 ## isnew
 職缺更新時間
 
-資料型態：數字代碼（int）
+資料型態：數字代碼（int code）
 ||代碼（單選）|
 |:-:|:-:|
 |本日最新|0|
@@ -61,7 +60,7 @@
 ## jobexp
 工作經驗
 
-資料型態：數字代碼（int）
+資料型態：數字代碼（int code）
 ||代碼（多選）|
 |:-:|:-:|
 |1年以下|1|
@@ -73,7 +72,7 @@
 ## s9
 出勤規則
 
-資料型態：數字代碼（int）
+資料型態：數字代碼（int code）
 ||代碼（多選）|
 |:-:|:-:|
 |日班|1|
@@ -84,7 +83,7 @@
 ## wktm
 週休二日
 
-資料型態：數字代碼（int）
+資料型態：數字代碼（int code）
 ||代碼（單選）|
 |:-:|:-:|
 |週休二日|1|
@@ -92,7 +91,7 @@
 ## s5
 輪班
 
-資料型態：數字代碼（int）
+資料型態：數字代碼（int code）
 ||代碼（單選）|
 |:-:|:-:|
 |不須輪班|0|
@@ -101,7 +100,7 @@
 ## wt
 工作性質
 
-資料型態：數字代碼（int）
+資料型態：數字代碼（int code）
 ||代碼（多選）|
 |:-:|:-:|
 |長期工讀|1|
@@ -113,7 +112,7 @@
 ## rostatus
 是否為研發替代役 / 實習
 
-資料型態：數字代碼（int）
+資料型態：數字代碼（int code）
 ||代碼（多選）|
 |:-:|:-:|
 |研發替代役|16|
@@ -122,7 +121,7 @@
 ## manage
 是否為管理職
 
-資料型態：數字代碼（int）
+資料型態：數字代碼（int code）
 ||代碼（單選）|
 |:-:|:-:|
 |管理職|9|
@@ -130,16 +129,46 @@
 ## sr
 薪資顯示
 
-資料型態：數字代碼（int）
+資料型態：數字代碼（int code）
 ||代碼（單選）|
 |:-:|:-:|
 |薪資面議|18|
 |有寫薪資|99|
 
+## sctp
+薪資單位
+
+資料型態：字串代碼（string code）
+||代碼（單選）||
+|:-:|:-:|:-|
+|年|Y|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/_new#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/_new#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/_new#scmax)（選填）|
+|月|M|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/_new#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/_new#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/_new#scmax)（選填）|
+|日|D|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/_new#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/_new#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/_new#scmax)（選填）|
+|時|H|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/_new#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/_new#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/_new#scmax)（選填）|
+
+## scmin
+最小薪資
+
+資料型態：數字（int）
+> 搭配 [scstrict](https://github.com/Li732375/job104_spider/wiki/_new#scstrict)
+
+## scstrict
+是否啟用嚴格搜索（未確定）
+
+資料型態：數字代碼（int code）
+||代碼（單選）|
+|:-:|:-:|
+|啟用嚴格搜索|1|
+
+## scmax
+最大薪資
+
+資料型態：數字（int）
+
 ## 參數名稱
 作用或含意
 
-資料型態：字串（string）、數字代碼（int）、字串代碼（string）、編碼（code）
+資料型態：字串（string code）、數字代碼（int code）、字串代碼（string code）、英數編碼（code）
 ||代碼（單多選）|
 |:-:|:-:|
 |||
