@@ -8,20 +8,20 @@
 職位地區
 
 資料型態：數字代碼（int code）
-> 篇幅較大，洽詢右側連結
+> 篇幅較大，洽右側連結
 
 ## jobcat
 職務類別
 
 資料型態：數字代碼（int code）
-> 篇幅較大，洽詢右側連結
+> 篇幅較大，洽右側連結
 
 # 搜索列下標籤
 ## label
-標籤
+福利標籤
 
 資料型態：英數編碼（code）
-||代碼||
+||代碼（多選）||
 |:-:|:-:|-:|
 |年終獎金|wf1|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
 |節日獎金/贈品|wf2|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
