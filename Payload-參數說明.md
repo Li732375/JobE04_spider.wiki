@@ -4,14 +4,59 @@
 
 資料型態：字串（string code）
 
+## area
+職位地區
+
+資料型態：數字代碼（int code）
+> 篇幅較大，洽詢右側連結
+
+## jobcat
+職務類別
+
+資料型態：數字代碼（int code）
+> 篇幅較大，洽詢右側連結
+
 # 搜索列下標籤
 ## label
 標籤
 
 資料型態：英數編碼（code）
-||代碼|
-|:-:|:-:|
-|不用補班|wf11|
+||代碼||
+|:-:|:-:|-:|
+|年終獎金|wf1|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|節日獎金/贈品|wf2|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|員工旅遊|wf3|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|分紅配股|wf4|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|津貼/補助|wf7|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|彈性上下班|wf8|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|健康檢查|wf9|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|團體保險|wf10|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|不用補班|wf11|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|優於勞基法特休|wf12|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|不扣薪病/事假|wf13|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|生日假|wf14|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|新人假|wf15|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|員工宿舍|wf16|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|交通補助|wf17|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|停車位|wf18|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|交通車|wf19|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|租方補助|wf20|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|托嬰中心|wf21|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|帶寵物上班|wf22|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|子女教育獎助學金|wf23|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|家庭照顧假|wf24|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|家庭日|wf25|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|免費下午茶|wf26|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|員工餐廳|wf27|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|員工優惠|wf28|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|部門聚餐|wf29|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|社團活動|wf30|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|進修補助|wf31|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|專業證照獎金|wf32|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|外語學習補助|wf33|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|健身器材|wf34|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|生活工作諮詢|wf35|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|員工紓壓按摩|wf36|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
 
 # 排序列
 ## order
@@ -120,7 +165,15 @@
 ||代碼（多選）|
 |:-:|:-:|
 |研發替代役|16|
+|外籍人士|32|
 |實習工作|1024|
+|二度就業|2048|
+|中高齡(55~64歲)|4096|
+|高齡(65歲以上)|8192|
+|更生人|16384|
+|中壯齡(45~54歲)|32768|
+|僑生|65536|
+|新住民|131072|
 
 ## manage
 是否為管理職
@@ -171,22 +224,139 @@
 資料型態：數字（int）
 
 # 所有篩選條件 - 地點距離
-## 參數名稱
-作用或含意
+## mrt
+全台捷運站與輕軌
+> 最多 3 處
 
-資料型態：字串（string code）、數字代碼（int code）、字串代碼（string code）、英數編碼（code）
+資料型態：數字代碼（int code）
+||代碼（多選）|
+|:-:|:-:|
+|動物園|99001001001|
+> 作者不常使用，暫不列舉
+
+## newZone
+園區
+
+資料型態：數字代碼（int code）
+||代碼（多選）|
+|:-:|:-:|
+|竹科|1|
+|南科|3|
+> 作者不常使用，暫不列舉
+
+## remoteWork
+遠端工作型式
+
+資料型態：數字代碼（int code）
+||代碼（多選）|
+|:-:|:-:|
+|完全遠端|1|
+|部分遠端|2|
+
+# 所有篩選條件 - 身分能力
+## [rostatus](https://github.com/Li732375/job104_spider/wiki/_new#rostatus)
+
+## disRole
+接受身心障礙類型
+
+資料型態：數字代碼（int code）
+||代碼（單選）|
+|:-:|:-:|
+|視覺障礙|1|
+|聽覺或平衡機能障礙|2|
+|自閉症|3|
+|慢性精神病|4|
+|肢體障礙(上肢)|5|
+|肢體障礙(下肢)|6|
+|肢體障礙(軀幹)|7|
+|聲音或語言機能障礙|8|
+|顏面損傷|9|
+|其他障礙|10|
+|不拘|99|
+
+## [jobexp](https://github.com/Li732375/job104_spider/wiki/_new#jobexp)
+
+## edu
+學歷
+
+資料型態：數字代碼（int code）
+||代碼（多選）|
+|:-:|:-:|
+|高中職以下|1|
+|高中職|2|
+|專科|3|
+|大學|4|
+|碩士|5|
+|博士|6|
+
+## dep
+科系要求
+> 最多 5 個
+
+資料型態：數字代碼（int code）
+||代碼（多選）|
+|:-:|:-:|
+|||
+> 作者不常使用，暫不列舉
+
+## lang
+外語要求
+
+資料型態：數字代碼（int code）
+||代碼（多選）|
+|:-:|:-:|
+|英文|1|
+|日文|2|
+|法文|3|
+|德文|4|
+|西班牙文|5|
+|越文|9|
+|泰文|10|
+|馬來文|11|
+|印尼文|12|
+|韓文|13|
+|俄文|14|
+|義大利文|15|
+|葡萄牙文|16|
+|阿拉伯文|17|
+|中文|18|
+|菲律賓文|19|
+|其他|49|
+
+# 所有篩選條件 - 公司相關
+## indcat
+公司產業
+> 最多 5 個
+
+資料型態：數字代碼（int code）
 ||代碼（單多選）|
 |:-:|:-:|
 |||
+> 作者不常使用，暫不列舉
 
-## 參數名稱
-作用或含意
+## zone
+公司類型
 
-資料型態：字串（string code）、數字代碼（int code）、字串代碼（string code）、英數編碼（code）
-||代碼（單多選）|
+資料型態：數字代碼（int code）
+||代碼（多選）|
 |:-:|:-:|
-|||
+|外商資訊|4|
+|外商ㄧ般|5|
+|上市上櫃|16|
 
+# 所有篩選條件 - 福利制度
+## [label](https://github.com/Li732375/job104_spider/wiki/_new#label)
+
+## labelOperation
+標籤符合標準
+
+資料型態：數字代碼（int code）
+||代碼（單選）|
+|:-:|:-:|
+|所選福利全部包含|1|
+|所選福利全部包含任1項|2|
+
+# 所有篩選條件 - XXXX
 ## 參數名稱
 作用或含意
 
