@@ -1,5 +1,10 @@
+## indcat
+公司產業
+
 ## excludeIndustryCat
 排除產業
+
+***
 
 資料型態：數字代碼（int code）
 ### 批發／零售／傳直銷業
