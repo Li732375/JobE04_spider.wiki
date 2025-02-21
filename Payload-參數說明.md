@@ -1,8 +1,35 @@
+# 操作說明
+
+網址 `https://www.104.com.tw/jobs/search/api/jobs?` 後開始追加需要的參數
+
+若參數一個以上則以 '&' 分隔
+
+`https://www.104.com.tw/jobs/search/api/jobs?jobsource=index_s&mode=s&page=1&pagesize=20`
+
+部分參數可以多選，在數量限制下以 ',' (URL encode 為 %2) 連接
+
+`https://www.104.com.tw/jobs/search/api/jobs?jobsource=afternewyear&`**label=wf11%2Cwf12**`&mode=s&page=1&pagesize=20&searchJobs=1`
+
+
+
+# 參數範例格式
+```
+## 參數名稱
+作用或含意
+
+資料型態：字串（string） / 數字代碼（int code） / 字串代碼（string code） / 英數編碼（code）
+||代碼（單 / 多選）|
+|:-:|:-:|
+|||
+```
+
+***
+
 # 搜索列
 ## keyword
 搜索關鍵字
 
-資料型態：字串（string code）
+資料型態：字串（string）
 
 ## area
 職位地區
@@ -329,10 +356,7 @@
 > 最多 5 個
 
 資料型態：數字代碼（int code）
-||代碼（單多選）|
-|:-:|:-:|
-|||
-> 作者不常使用，暫不列舉
+> 篇幅較大，洽右側連結
 
 ## zone
 公司類型
@@ -357,11 +381,21 @@
 |所選福利全部包含任1項|2|
 
 # 所有篩選條件 - 排除條件
-## 參數名稱
-作用或含意
 
-資料型態：字串（string code）、數字代碼（int code）、字串代碼（string code）、英數編碼（code）
-||代碼（單多選）|
-|:-:|:-:|
-|||
+## excludeIndustryCat
+排除產業
 
+資料型態：數字代碼（int code）
+> 篇幅較大，洽右側連結
+
+## excludeJobKeyword
+排除關鍵字
+
+資料型態：字串（string code）
+> 可複用，上限 10 組，每組 10 字元
+
+## excludeCompanyByCustno
+排除公司
+
+資料型態：英數編碼（code）
+> 數量實在過多，直接前往網站測試吧！
