@@ -321,7 +321,7 @@
 > 最多 5 個
 
 資料型態：數字代碼（int code）
-> 篇幅較大，洽右側 [dep](https://github.com/Li732375/job104_spider/wiki/Payload-%E5%8F%83%E6%95%B8_%E7%A7%91%E7%B3%BB%E8%A6%81%E6%B1%82%EF%BC%88dep%EF%BC%89/_edit)
+> 篇幅較大，洽右側 [dep](https://github.com/Li732375/job104_spider/wiki/Payload-%E5%8F%83%E6%95%B8_%E7%A7%91%E7%B3%BB%E8%A6%81%E6%B1%82%EF%BC%88dep%EF%BC%89)
 
 ## lang
 外語要求
