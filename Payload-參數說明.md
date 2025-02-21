@@ -35,13 +35,13 @@
 職位地區
 
 資料型態：數字代碼（int code）
-> 篇幅較大，洽右側連結
+> 篇幅較大，洽右側 [area](https://github.com/Li732375/job104_spider/wiki/Payload-%E5%8F%83%E6%95%B8_%E5%9C%B0%E5%8D%80%EF%BC%88area%EF%BC%89)
 
 ## jobcat
 職務類別
 
 資料型態：數字代碼（int code）
-> 篇幅較大，洽右側連結
+> 篇幅較大，洽右側 [jobcat](https://github.com/Li732375/job104_spider/wiki/Payload-%E5%8F%83%E6%95%B8_%E8%81%B7%E5%8B%99%E9%A1%9E%E5%88%A5%EF%BC%88jobcat%EF%BC%89)
 
 # 搜索列下標籤
 ## label
@@ -321,10 +321,7 @@
 > 最多 5 個
 
 資料型態：數字代碼（int code）
-||代碼（多選）|
-|:-:|:-:|
-|||
-> 作者不常使用，暫不列舉
+> 篇幅較大，洽右側 [dep](https://github.com/Li732375/job104_spider/wiki/Payload-%E5%8F%83%E6%95%B8_%E7%A7%91%E7%B3%BB%E8%A6%81%E6%B1%82%EF%BC%88dep%EF%BC%89/_edit)
 
 ## lang
 外語要求
@@ -356,7 +353,7 @@
 > 最多 5 個
 
 資料型態：數字代碼（int code）
-> 篇幅較大，洽右側連結
+> 篇幅較大，洽右側 [indcat](https://github.com/Li732375/job104_spider/wiki/Payload-%E5%8F%83%E6%95%B8_%E5%85%AC%E5%8F%B8%E7%94%A2%E6%A5%AD%E3%80%81%E6%8E%92%E9%99%A4%E7%94%A2%E6%A5%AD%EF%BC%88indcat%E3%80%81excludeIndustryCat%EF%BC%89)
 
 ## zone
 公司類型
@@ -386,7 +383,7 @@
 排除產業
 
 資料型態：數字代碼（int code）
-> 篇幅較大，洽右側連結
+> 篇幅較大，洽右側 [excludeIndustryCat](https://github.com/Li732375/job104_spider/wiki/Payload-%E5%8F%83%E6%95%B8_%E5%85%AC%E5%8F%B8%E7%94%A2%E6%A5%AD%E3%80%81%E6%8E%92%E9%99%A4%E7%94%A2%E6%A5%AD%EF%BC%88indcat%E3%80%81excludeIndustryCat%EF%BC%89)
 
 ## excludeJobKeyword
 排除關鍵字
