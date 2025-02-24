@@ -62,6 +62,8 @@
 
 資料型態：數字（int）
 
+> 網頁限制數量不超過 150
+
 ## pagesize
 每頁顯示職缺筆數（實際顯示數量會再 +2），預設為 20
 
@@ -88,7 +90,7 @@
 
 資料型態：數字代碼（int code）
 
-> 網頁限制數量為 10
+> 網頁限制數量不超過 10
 
 > 篇幅較大，洽右側 [area](https://github.com/Li732375/job104_spider/wiki/Payload-%E5%8F%83%E6%95%B8_%E5%9C%B0%E5%8D%80%EF%BC%88area%EF%BC%89)
 
@@ -97,7 +99,7 @@
 
 資料型態：數字代碼（int code）
 
-> 網頁限制數量為 5
+> 網頁限制數量不超過 5
 
 > 篇幅較大，洽右側 [jobcat](https://github.com/Li732375/job104_spider/wiki/Payload-%E5%8F%83%E6%95%B8_%E8%81%B7%E5%8B%99%E9%A1%9E%E5%88%A5%EF%BC%88jobcat%EF%BC%89)
 
@@ -318,7 +320,7 @@
 # 所有篩選條件 - 地點距離
 ## mrt
 全台捷運站與輕軌
-> 網頁限制選擇總數為 3
+> 網頁限制選擇總數不超過 3
 
 資料型態：數字代碼（int code）
 ||代碼（多選）|
@@ -383,7 +385,7 @@
 
 ## dep
 科系要求
-> 網頁限制選擇總數為 5
+> 網頁限制選擇總數不超過 5
 
 資料型態：數字代碼（int code）
 > 篇幅較大，洽右側 [dep](https://github.com/Li732375/job104_spider/wiki/Payload-%E5%8F%83%E6%95%B8_%E7%A7%91%E7%B3%BB%E8%A6%81%E6%B1%82%EF%BC%88dep%EF%BC%89)
@@ -415,7 +417,7 @@
 # 所有篩選條件 - 公司相關
 ## indcat
 公司產業
-> 網頁限制選擇總數為 5
+> 網頁限制選擇總數不超過 5
 
 資料型態：數字代碼（int code）
 > 篇幅較大，洽右側 [indcat](https://github.com/Li732375/job104_spider/wiki/Payload-%E5%8F%83%E6%95%B8_%E5%85%AC%E5%8F%B8%E7%94%A2%E6%A5%AD%E3%80%81%E6%8E%92%E9%99%A4%E7%94%A2%E6%A5%AD%EF%BC%88indcat%E3%80%81excludeIndustryCat%EF%BC%89)
@@ -449,7 +451,7 @@
 
 資料型態：數字代碼（int code）
 
-> 網頁限制選擇總數為 5
+> 網頁限制選擇總數不超過 5
 
 > 篇幅較大，洽右側 [excludeIndustryCat](https://github.com/Li732375/job104_spider/wiki/Payload-%E5%8F%83%E6%95%B8_%E5%85%AC%E5%8F%B8%E7%94%A2%E6%A5%AD%E3%80%81%E6%8E%92%E9%99%A4%E7%94%A2%E6%A5%AD%EF%BC%88indcat%E3%80%81excludeIndustryCat%EF%BC%89)
 
@@ -457,7 +459,7 @@
 排除關鍵字
 
 資料型態：字串（string code）
-> 可複用，上限 10 組，每組 10 字元
+> 可複用，上限不超過 10 組，每組不超過 10 字元
 
 ## excludeCompanyByCustno
 排除公司
