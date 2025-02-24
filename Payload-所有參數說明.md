@@ -17,7 +17,7 @@
 ## 參數名稱
 作用或含意
 
-資料型態：字串（string） / 數字代碼（int code） / 數字（int） / 字串代碼（string code） / 英數編碼（code）
+資料型態：字串（string） / 字串代碼（string code） / 數字代碼（int code） / 數字（int） / 英數編碼（code）
 ||代碼（單 / 多選）|
 |:-:|:-:|
 |||
