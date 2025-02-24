@@ -108,7 +108,7 @@
 例如要尋找 **門市／店員／專櫃人員**：
 `https://www.104.com.tw/jobs/search/api/jobs?jobcat=2005002004&pagesize=20`
 
-預設僅第一頁，若要在往下則需要搭配頁數 [page](https://github.com/Li732375/job104_spider/wiki/_new#page)
+預設僅第一頁，若要在往下則需要搭配頁數 [page](https://github.com/Li732375/job104_spider/wiki/#page)
 
 # 搜索列下標籤
 ## label
@@ -117,40 +117,40 @@
 資料型態：英數編碼（code）
 ||代碼（多選）||
 |:-:|:-:|-:|
-|年終獎金|wf1|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|節日獎金/贈品|wf2|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|員工旅遊|wf3|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|分紅配股|wf4|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|津貼/補助|wf7|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|彈性上下班|wf8|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|健康檢查|wf9|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|團體保險|wf10|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|不用補班|wf11|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|優於勞基法特休|wf12|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|不扣薪病/事假|wf13|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|生日假|wf14|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|新人假|wf15|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|員工宿舍|wf16|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|交通補助|wf17|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|停車位|wf18|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|交通車|wf19|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|租方補助|wf20|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|托嬰中心|wf21|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|帶寵物上班|wf22|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|子女教育獎助學金|wf23|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|家庭照顧假|wf24|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|家庭日|wf25|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|免費下午茶|wf26|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|員工餐廳|wf27|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|員工優惠|wf28|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|部門聚餐|wf29|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|社團活動|wf30|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|進修補助|wf31|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|專業證照獎金|wf32|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|外語學習補助|wf33|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|健身器材|wf34|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|生活工作諮詢|wf35|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
-|員工紓壓按摩|wf36|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/_new#labelOperation)|
+|年終獎金|wf1|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|節日獎金/贈品|wf2|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|員工旅遊|wf3|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|分紅配股|wf4|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|津貼/補助|wf7|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|彈性上下班|wf8|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|健康檢查|wf9|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|團體保險|wf10|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|不用補班|wf11|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|優於勞基法特休|wf12|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|不扣薪病/事假|wf13|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|生日假|wf14|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|新人假|wf15|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|員工宿舍|wf16|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|交通補助|wf17|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|停車位|wf18|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|交通車|wf19|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|租方補助|wf20|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|托嬰中心|wf21|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|帶寵物上班|wf22|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|子女教育獎助學金|wf23|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|家庭照顧假|wf24|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|家庭日|wf25|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|免費下午茶|wf26|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|員工餐廳|wf27|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|員工優惠|wf28|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|部門聚餐|wf29|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|社團活動|wf30|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|進修補助|wf31|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|專業證照獎金|wf32|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|外語學習補助|wf33|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|健身器材|wf34|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|生活工作諮詢|wf35|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
+|員工紓壓按摩|wf36|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/#labelOperation)|
 
 # 排序列
 ## order
@@ -159,10 +159,10 @@
 資料型態：數字代碼（int code）
 ||代碼（單選）||
 |:-:|:-:|:-:|
-|經驗|3|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/_new#asc)|
-|學歷|4|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/_new#asc)|
-|應徵人數|7|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/_new#asc)|
-|薪資待遇|13|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/_new#asc)|
+|經驗|3|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/#asc)|
+|學歷|4|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/#asc)|
+|應徵人數|7|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/#asc)|
+|薪資待遇|13|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/#asc)|
 |符合度|15|
 |最近更新|16|
 
@@ -182,11 +182,11 @@
 資料型態：數字代碼（int code）
 ||代碼（單選）||
 |:-:|:-:|:-|
-|全部|0|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/_new#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/_new#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/_new#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/_new#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/_new#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/_new#wt)、[rostatus](https://github.com/Li732375/job104_spider/wiki/_new#rostatus)、[manage](https://github.com/Li732375/job104_spider/wiki/_new#manage)|
-|全職|1|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/_new#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/_new#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/_new#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/_new#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/_new#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/_new#wt)、[manage](https://github.com/Li732375/job104_spider/wiki/_new#manage)|
-|兼職|2|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/_new#isnew)、[s9](https://github.com/Li732375/job104_spider/wiki/_new#s9)、[s5](https://github.com/Li732375/job104_spider/wiki/_new#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/_new#wt)、[rostatus](https://github.com/Li732375/job104_spider/wiki/_new#rostatus)|
-|高階|3|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/_new#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/_new#jobexp)（僅 5、10、99）、[manage](https://github.com/Li732375/job104_spider/wiki/_new#manage)|
-|派遣|4|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/_new#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/_new#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/_new#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/_new#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/_new#s5)|
+|全部|0|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/#wt)、[rostatus](https://github.com/Li732375/job104_spider/wiki/#rostatus)、[manage](https://github.com/Li732375/job104_spider/wiki/#manage)|
+|全職|1|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/#wt)、[manage](https://github.com/Li732375/job104_spider/wiki/#manage)|
+|兼職|2|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/#isnew)、[s9](https://github.com/Li732375/job104_spider/wiki/#s9)、[s5](https://github.com/Li732375/job104_spider/wiki/#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/#wt)、[rostatus](https://github.com/Li732375/job104_spider/wiki/#rostatus)|
+|高階|3|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/#jobexp)（僅 5、10、99）、[manage](https://github.com/Li732375/job104_spider/wiki/#manage)|
+|派遣|4|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/#s5)|
 
 ## isnew
 職缺更新時間
@@ -293,16 +293,16 @@
 資料型態：字串代碼（string code）
 ||代碼（單選）||
 |:-:|:-:|:-|
-|年|Y|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/_new#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/_new#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/_new#scmax)（選填）|
-|月|M|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/_new#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/_new#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/_new#scmax)（選填）|
-|日|D|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/_new#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/_new#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/_new#scmax)（選填）|
-|時|H|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/_new#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/_new#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/_new#scmax)（選填）|
+|年|Y|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/#scmax)（選填）|
+|月|M|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/#scmax)（選填）|
+|日|D|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/#scmax)（選填）|
+|時|H|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/#scmax)（選填）|
 
 ## scmin
 最小薪資
 
 資料型態：數字（int）
-> 搭配 [scstrict](https://github.com/Li732375/job104_spider/wiki/_new#scstrict)
+> 搭配 [scstrict](https://github.com/Li732375/job104_spider/wiki/#scstrict)
 
 ## scstrict
 是否啟用嚴格搜索（未確定）
@@ -348,7 +348,7 @@
 |部分遠端|2|
 
 # 所有篩選條件 - 身分能力
-## [rostatus](https://github.com/Li732375/job104_spider/wiki/_new#rostatus)
+## [rostatus](https://github.com/Li732375/job104_spider/wiki/#rostatus)
 
 ## disRole
 接受身心障礙類型
@@ -368,7 +368,7 @@
 |其他障礙|10|
 |不拘|99|
 
-## [jobexp](https://github.com/Li732375/job104_spider/wiki/_new#jobexp)
+## [jobexp](https://github.com/Li732375/job104_spider/wiki/#jobexp)
 
 ## edu
 學歷
@@ -433,7 +433,7 @@
 |上市上櫃|16|
 
 # 所有篩選條件 - 福利制度
-## [label](https://github.com/Li732375/job104_spider/wiki/_new#label)
+## [label](https://github.com/Li732375/job104_spider/wiki/#label)
 
 ## labelOperation
 標籤符合標準
