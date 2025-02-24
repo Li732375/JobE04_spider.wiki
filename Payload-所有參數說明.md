@@ -10,7 +10,7 @@
 
 `https://www.104.com.tw/jobs/search/api/jobs?jobsource=afternewyear&`**label=wf11%2Cwf12**`&mode=s&page=1&pagesize=20&searchJobs=1`
 
-
+> 留意該參數數量上限！
 
 # 參數範例格式
 ```
