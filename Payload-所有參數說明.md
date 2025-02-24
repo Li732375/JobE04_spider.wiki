@@ -17,11 +17,46 @@
 ## 參數名稱
 作用或含意
 
-資料型態：字串（string） / 數字代碼（int code） / 字串代碼（string code） / 英數編碼（code）
+資料型態：字串（string） / 數字代碼（int code） / 數字（int） / 字串代碼（string code） / 英數編碼（code）
 ||代碼（單 / 多選）|
 |:-:|:-:|
 |||
 ```
+
+***
+
+# 基本參數
+## jobsource
+作用或含意
+
+資料型態：字串代碼（string code）
+||代碼（單選）|
+|:-:|:-:|
+|||
+
+## mode
+作用或含意
+
+資料型態：字串代碼（string code）
+||代碼（單選）|
+|:-:|:-:|
+|||
+
+## page
+作用或含意
+
+資料型態：數字（int）
+||代碼（單選）|
+|:-:|:-:|
+|||
+
+## searchJobs
+作用或含意
+
+資料型態：數字代碼（int code）
+||代碼（單選）|
+|:-:|:-:|
+|||
 
 ***
 
@@ -48,6 +83,13 @@
 > 網頁限制數量為 5
 
 > 篇幅較大，洽右側 [jobcat](https://github.com/Li732375/job104_spider/wiki/Payload-%E5%8F%83%E6%95%B8_%E8%81%B7%E5%8B%99%E9%A1%9E%E5%88%A5%EF%BC%88jobcat%EF%BC%89)
+
+可以單用，直接指定有包含該職務類別的職缺
+
+例如要尋找 **門市／店員／專櫃人員**：
+`https://www.104.com.tw/jobs/search/api/jobs?jobcat=2005002004&pagesize=20`
+
+預設僅第一頁，若要在往下則需要搭配頁數 [page](https://github.com/Li732375/job104_spider/wiki/_new#page)
 
 # 搜索列下標籤
 ## label
