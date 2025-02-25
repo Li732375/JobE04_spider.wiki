@@ -12,8 +12,7 @@
 
 - 🚀 **批量爬取職缺資料**
 - 📊 **轉換為 Excel 格式（`.xlsx`）**
-- 🔍 **支援搜尋條件（關鍵字、地點、產業等）**
-- ⚡ **自訂 `payload` 參數（可調整查詢結果）**
+- ⚡ **自訂 `payload` 參數（[Payload 所有參數說明](https://github.com/Li732375/job104_spider/wiki/Payload-%E6%89%80%E6%9C%89%E5%8F%83%E6%95%B8%E8%AA%AA%E6%98%8E)）**
 
 ---
 
