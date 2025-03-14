@@ -55,8 +55,8 @@
 資料型態：字串代碼（string code）
 ||代碼（單選）|示意圖|
 |:-:|:-:|:-:|
-|摘要（summary）|s| ![摘要模式介面圖](./images/摘要模式.png) |
-|列表（list）|l| ![列表模式介面圖](./images/列表模式.png) |
+|摘要（summary）|s| ![摘要模式介面圖](./images/summary_mode.png) |
+|列表（list）|l| ![列表模式介面圖](./images/list_mode.png) |
 
 ## page
 該批資料當前頁數
