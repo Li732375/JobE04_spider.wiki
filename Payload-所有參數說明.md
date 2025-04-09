@@ -329,6 +329,46 @@
 |動物園|99001001001|
 > 作者不常使用，暫不列舉
 
+## address
+地址搜尋
+
+資料型態：字串（string）
+> 搭配 [transType](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#transType)、[transTime](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#transTime) 進行 **範圍搜索**
+
+## transType
+交通類型
+
+資料型態：數字代碼（int code）
+||代碼（單選）|
+|:-:|:-:|
+|機車|1|
+|步行|2|
+|腳踏車|3|
+|汽車|4|
+|火車|5|
+> 搭配 [address](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#address)、[transTime](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#transTime) 進行 **範圍搜索**
+
+## transTime
+交通時間
+
+資料型態：數字代碼（int code）
+| 時間（單選） | 代碼 |
+|:-:|:-:|
+|5分鐘|5|
+|10分鐘|10|
+|15分鐘|15|
+|20分鐘|20|
+|25分鐘|25|
+|30分鐘|30|
+|35分鐘|35|
+|40分鐘|40|
+|45分鐘|45|
+|50分鐘|50|
+|55分鐘|55|
+|60分鐘|60|
+
+> 搭配 [address](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#address)、[transType](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#transType) 進行 **範圍搜索**
+
 ## newZone
 園區
 
