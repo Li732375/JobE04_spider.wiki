@@ -38,7 +38,7 @@
 主題專區
 
 資料型態：字串代碼（string code）
-> 
+
 ||代碼（單選）|
 |:-:|:-:|
 |首頁直接搜尋|index_s|
@@ -48,6 +48,8 @@
 |熱門職缺|index_hot_c|
 |搜尋欄結果|joblist_search|
 |新鮮人專區|freshman_sug|
+
+> 預設就使用 index_s or joblist_search 吧！
 
 ## mode
 每批職缺顯示樣式
