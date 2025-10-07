@@ -18,9 +18,9 @@
 作用或含意
 
 資料型態：字串（string） / 字串代碼（string code） / 數字代碼（int code） / 數字（int） / 英數編碼（code）
-||代碼（單 / 多選）|
+|  | 代碼（單 / 多選）|
 |:-:|:-:|
-|||
+|  |  |
 ```
 
 ***
@@ -30,24 +30,24 @@
 作用或含意不明。
 
 資料型態：數字代碼（int code）
-||代碼（單選）|
+| 代碼（單選）|  |
 |:-:|:-:|
-|不明狀態含義|1|
+|1|不明狀態含義|
 
 ## jobsource
 主題專區
 
 資料型態：字串代碼（string code）
 
-||代碼（單選）|
+| 代碼（單選）|  |
 |:-:|:-:|
-|首頁直接搜尋|index_s|
-|選取標籤後|afternewyear|
-|找工作|tab_cs_to_job|
-|找公司|tab_job_to_cs|
-|熱門職缺|index_hot_c|
-|搜尋欄結果|joblist_search|
-|新鮮人專區|freshman_sug|
+|index_s|首頁直接搜尋|
+|afternewyear|選取標籤後|
+|tab_cs_to_job|找工作|
+|tab_job_to_cs|找公司|
+|index_hot_c|熱門職缺|
+|joblist_search|搜尋欄結果|
+|freshman_sug|新鮮人專區|
 
 > 預設就使用 index_s or joblist_search 吧！
 
@@ -55,10 +55,10 @@
 每批職缺顯示樣式
 
 資料型態：字串代碼（string code）
-||代碼（單選）|示意圖|
+| 代碼（單選）|  | 示意圖 |
 |:-:|:-:|:-:|
-|摘要（summary）|s|![摘要模式介面圖](https://github.com/Li732375/Job104_spider/blob/main/images/summary_mode.png)|
-|列表（list）|l|![列表模式介面圖](https://github.com/Li732375/Job104_spider/blob/main/images/list_mode.png)|
+|s|摘要（summary）|![摘要模式介面圖](https://github.com/Li732375/Job104_spider/blob/main/images/summary_mode.png)|
+|l|列表（list）|![列表模式介面圖](https://github.com/Li732375/Job104_spider/blob/main/images/list_mode.png)|
 
 ## page
 該批資料當前頁數
@@ -76,9 +76,9 @@
 作用或含意不明。
 
 資料型態：數字代碼（int code）
-||代碼（單選）|
+| 代碼（單選）|  |
 |:-:|:-:|
-|不明狀態含義|1|
+|1|不明狀態含義|
 
 ***
 
@@ -118,188 +118,188 @@
 福利標籤
 
 資料型態：英數編碼（code）
-||代碼（多選）||
+| 代碼（多選）|  |  |
 |:-:|:-:|-:|
-|年終獎金|wf1|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|節日獎金/贈品|wf2|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|員工旅遊|wf3|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|分紅配股|wf4|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|津貼/補助|wf7|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|彈性上下班|wf8|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|健康檢查|wf9|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|團體保險|wf10|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|不用補班|wf11|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|優於勞基法特休|wf12|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|不扣薪病/事假|wf13|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|生日假|wf14|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|新人假|wf15|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|員工宿舍|wf16|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|交通補助|wf17|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|停車位|wf18|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|交通車|wf19|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|租方補助|wf20|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|托嬰中心|wf21|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|帶寵物上班|wf22|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|子女教育獎助學金|wf23|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|家庭照顧假|wf24|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|家庭日|wf25|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|免費下午茶|wf26|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|員工餐廳|wf27|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|員工優惠|wf28|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|部門聚餐|wf29|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|社團活動|wf30|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|進修補助|wf31|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|專業證照獎金|wf32|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|外語學習補助|wf33|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|健身器材|wf34|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|生活工作諮詢|wf35|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
-|員工紓壓按摩|wf36|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf1|年終獎金|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf2|節日獎金/贈品|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf3|員工旅遊|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf4|分紅配股|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf7|津貼/補助|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf8|彈性上下班|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf9|健康檢查|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf10|團體保險|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf11|不用補班|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf12|優於勞基法特休|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf13|不扣薪病/事假|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf14|生日假|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf15|新人假|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf16|員工宿舍|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf17|交通補助|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf18|停車位|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf19|交通車|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf20|租方補助|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf21|托嬰中心|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf22|帶寵物上班|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf23|子女教育獎助學金|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf24|家庭照顧假|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf25|家庭日|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf26|免費下午茶|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf27|員工餐廳|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf28|員工優惠|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf29|部門聚餐|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf30|社團活動|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf31|進修補助|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf32|專業證照獎金|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf33|外語學習補助|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf34|健身器材|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf35|生活工作諮詢|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
+|wf36|員工紓壓按摩|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
 
 # 排序列
 ## order
 排序依據
 
 資料型態：數字代碼（int code）
-||代碼（單選）||
+| 代碼（單選）|  |  |
 |:-:|:-:|:-:|
-|經驗|3|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#asc)|
-|學歷|4|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#asc)|
-|應徵人數|7|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#asc)|
-|薪資待遇|13|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#asc)|
-|符合度|15|
-|最近更新|16|
+|3|經驗|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#asc)|
+|4|學歷|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#asc)|
+|7|應徵人數|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#asc)|
+|13|薪資待遇|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#asc)|
+|15|符合度||
+|16|最近更新||
 
 ## asc
 排序方向
 
 資料型態：數字代碼（int code）
-||代碼（單選）|
+| 代碼（單選）|  |
 |:-:|:-:|
-|降冪 (大 -> 小)|0|
-|升冪 (小 -> 大)|1|
+|0|降冪 (大 -> 小)|
+|1|升冪 (小 -> 大)|
 
 # 所有篩選條件 - 工作要求
 ## ro
 工作型態
 
 資料型態：數字代碼（int code）
-||代碼（單選）||
+| 代碼（單選）|  |  |
 |:-:|:-:|:-|
-|全部|0|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wt)、[rostatus](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#rostatus)、[manage](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#manage)|
-|全職|1|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wt)、[manage](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#manage)|
-|兼職|2|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#isnew)、[s9](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s9)、[s5](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wt)、[rostatus](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#rostatus)|
-|高階|3|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#jobexp)（僅 5、10、99）、[manage](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#manage)|
-|派遣|4|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s5)|
+|0|全部|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wt)、[rostatus](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#rostatus)、[manage](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#manage)|
+|1|全職|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wt)、[manage](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#manage)|
+|2|兼職|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#isnew)、[s9](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s9)、[s5](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wt)、[rostatus](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#rostatus)|
+|3|高階|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#jobexp)（僅 5、10、99）、[manage](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#manage)|
+|4|派遣|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s5)|
 
 ## isnew
 職缺更新時間
 
 資料型態：數字代碼（int code）
-||代碼（單選）|
+| 代碼（單選）|  |
 |:-:|:-:|
-|本日最新|0|
-|三日內|3|
-|一週內|7|
-|兩週內|14|
-|一個月內|30|
+|0|本日最新|
+|3|三日內|
+|7|一週內|
+|14|兩週內|
+|30|一個月內|
 
 ## jobexp
 工作經驗
 
 資料型態：數字代碼（int code）
-||代碼（多選）|
+| 代碼（多選）|  |
 |:-:|:-:|
-|不拘 / 1年以下|1|
-|1-3年|3|
-|3-5年|5|
-|5-10年|10|
-|10年以上|99|
+|1|不拘 / 1年以下|
+|3|1-3年|
+|5|3-5年|
+|10|5-10年|
+|99|10年以上|
 
 ## s9
 出勤規則
 
 資料型態：數字代碼（int code）
-||代碼（多選）|
+| 代碼（多選）|  |
 |:-:|:-:|
-|日班|1|
-|晚班|2|
-|大夜班|4|
-|假日班|8|
+|1|日班|
+|2|晚班|
+|4|大夜班|
+|8|假日班|
 
 ## wktm
 週休二日
 
 資料型態：數字代碼（int code）
-||代碼（單選）|
+| 代碼（單選）|  |
 |:-:|:-:|
-|週休二日|1|
+|1|週休二日|
 
 ## s5
 輪班
 
 資料型態：數字代碼（int code）
-||代碼（單選）|
+| 代碼（單選）|  |
 |:-:|:-:|
-|不須輪班|0|
-|輪班|256|
+|0|不須輪班|
+|256|輪班|
 
 ## wt
 工讀時段
 
 資料型態：數字代碼（int code）
-||代碼（多選）|
+| 代碼（多選）|  |
 |:-:|:-:|
-|長期工讀|1|
-|短期工讀|2|
-|假日工讀|4|
-|寒假工讀|8|
-|暑假工讀|16|
+|1|長期工讀|
+|2|短期工讀|
+|4|假日工讀|
+|8|寒假工讀|
+|16|暑假工讀|
 
 ## rostatus
 身分類型
 
 資料型態：數字代碼（int code）
-||代碼（多選）|
+| 代碼（多選）|  |
 |:-:|:-:|
-|研發替代役|16|
-|外籍人士|32|
-|實習工作|1024|
-|二度就業|2048|
-|中高齡(55~64歲)|4096|
-|高齡(65歲以上)|8192|
-|更生人|16384|
-|中壯齡(45~54歲)|32768|
-|僑生|65536|
-|新住民|131072|
+|16|研發替代役|
+|32|外籍人士|
+|1024|實習工作|
+|2048|二度就業|
+|4096|中高齡(55~64歲)|
+|8192|高齡(65歲以上)|
+|16384|更生人|
+|32768|中壯齡(45~54歲)|
+|65536|僑生|
+|131072|新住民|
 
 ## manage
 是否為管理職
 
 資料型態：數字代碼（int code）
-||代碼（單選）|
+| 代碼（單選）|  |
 |:-:|:-:|
-|管理職|9|
+|9|管理職|
 
 # 所有篩選條件 - 薪資待遇
 ## sr
 薪資顯示型態
 
 資料型態：數字代碼（int code）
-||代碼（單選）|
+| 代碼（單選）|  |
 |:-:|:-:|
-|薪資面議|18|
-|有寫薪資|99|
+|18|薪資面議|
+|99|有寫薪資|
 
 ## sctp
 薪資單位
 
 資料型態：字串代碼（string code）
-||代碼（單選）||
+| 代碼（單選）|  |  |
 |:-:|:-:|:-|
-|年|Y|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmax)（選填）|
-|月|M|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmax)（選填）|
-|日|D|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmax)（選填）|
-|時|H|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmax)（選填）|
+|Y|年|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmax)（選填）|
+|M|月|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmax)（選填）|
+|D|日|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmax)（選填）|
+|H|時|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmax)（選填）|
 
 ## scmin
 最小薪資
@@ -311,9 +311,9 @@
 是否啟用嚴格搜索（未確定）
 
 資料型態：數字代碼（int code）
-||代碼（單選）|
+| 代碼（單選）|  |
 |:-:|:-:|
-|啟用嚴格搜索|1|
+|1|啟用嚴格搜索|
 
 ## scmax
 最大薪資
@@ -326,9 +326,9 @@
 > 網頁限制選擇總數不超過 3
 
 資料型態：數字代碼（int code）
-||代碼（多選）|
+| 代碼（多選）| 站名 |
 |:-:|:-:|
-|動物園|99001001001|
+|99001001001|動物園|
 > 作者不常使用，暫不列舉
 
 ## address
@@ -341,33 +341,33 @@
 交通類型
 
 資料型態：數字代碼（int code）
-||代碼（單選）|
+| 代碼（單選）|  |
 |:-:|:-:|
-|機車|1|
-|步行|2|
-|腳踏車|3|
-|汽車|4|
-|火車|5|
+|1|機車|
+|2|步行|
+|3|腳踏車|
+|4|汽車|
+|5|火車|
 > 搭配 [address](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#address)、[transTime](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#transTime) 進行 **範圍搜索**
 
 ## transTime
 交通時間
 
 資料型態：數字代碼（int code）
-||代碼（單選）|
+| 代碼（單選）| 時長 |
 |:-:|:-:|
-|5分鐘|5|
-|10分鐘|10|
-|15分鐘|15|
-|20分鐘|20|
-|25分鐘|25|
-|30分鐘|30|
-|35分鐘|35|
-|40分鐘|40|
-|45分鐘|45|
-|50分鐘|50|
-|55分鐘|55|
-|60分鐘|60|
+|5|5分鐘|
+|10|10分鐘|
+|15|15分鐘|
+|20|20分鐘|
+|25|25分鐘|
+|30|30分鐘|
+|35|35分鐘|
+|40|40分鐘|
+|45|45分鐘|
+|50|50分鐘|
+|55|55分鐘|
+|60|60分鐘|
 
 > 搭配 [address](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#address)、[transType](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#transType) 進行 **範圍搜索**
 
@@ -375,20 +375,20 @@
 園區
 
 資料型態：數字代碼（int code）
-||代碼（多選）|
+| 代碼（多選）|  |
 |:-:|:-:|
-|竹科|1|
-|南科|3|
+|1|竹科|
+|3|南科|
 > 作者不常使用，暫不列舉
 
 ## remoteWork
 遠端工作型式
 
 資料型態：數字代碼（int code）
-||代碼（多選）|
+| 代碼（多選）|  |
 |:-:|:-:|
-|完全遠端|1|
-|部分遠端|2|
+|1|完全遠端|
+|2|部分遠端|
 
 # 所有篩選條件 - 身分能力
 ## [rostatus](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#rostatus)
@@ -397,19 +397,19 @@
 接受身心障礙類型
 
 資料型態：數字代碼（int code）
-||代碼（單選）|
+| 代碼（單選）| 型別 |
 |:-:|:-:|
-|視覺障礙|1|
-|聽覺或平衡機能障礙|2|
-|自閉症|3|
-|慢性精神病|4|
-|肢體障礙(上肢)|5|
-|肢體障礙(下肢)|6|
-|肢體障礙(軀幹)|7|
-|聲音或語言機能障礙|8|
-|顏面損傷|9|
-|其他障礙|10|
-|不拘|99|
+|1|視覺障礙|
+|2|聽覺或平衡機能障礙|
+|3|自閉症|
+|4|慢性精神病|
+|5|肢體障礙(上肢)|
+|6|肢體障礙(下肢)|
+|7|肢體障礙(軀幹)|
+|8|聲音或語言機能障礙|
+|9|顏面損傷|
+|10|其他障礙|
+|99|不拘|
 
 ## [jobexp](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#jobexp)
 
@@ -417,14 +417,14 @@
 學歷
 
 資料型態：數字代碼（int code）
-||代碼（多選）|
+| 代碼（多選）|  |
 |:-:|:-:|
-|高中職以下|1|
-|高中職|2|
-|專科|3|
-|大學|4|
-|碩士|5|
-|博士|6|
+|1|高中職以下|
+|2|高中職|
+|3|專科|
+|4|大學|
+|5|碩士|
+|6|博士|
 
 ## dep
 科系要求
@@ -437,25 +437,25 @@
 外語要求
 
 資料型態：數字代碼（int code）
-||代碼（多選）|
+| 代碼（多選）|  |
 |:-:|:-:|
-|英文|1|
-|日文|2|
-|法文|3|
-|德文|4|
-|西班牙文|5|
-|越文|9|
-|泰文|10|
-|馬來文|11|
-|印尼文|12|
-|韓文|13|
-|俄文|14|
-|義大利文|15|
-|葡萄牙文|16|
-|阿拉伯文|17|
-|中文|18|
-|菲律賓文|19|
-|其他|49|
+|1|英文|
+|2|日文|
+|3|法文|
+|4|德文|
+|5|西班牙文|
+|9|越文|
+|10|泰文|
+|11|馬來文|
+|12|印尼文|
+|13|韓文|
+|14|俄文|
+|15|義大利文|
+|16|葡萄牙文|
+|17|阿拉伯文|
+|18|中文|
+|19|菲律賓文|
+|49|其他|
 
 # 所有篩選條件 - 公司相關
 ## indcat
@@ -469,11 +469,11 @@
 公司類型
 
 資料型態：數字代碼（int code）
-||代碼（多選）|
+| 代碼（多選）|  |
 |:-:|:-:|
-|外商資訊|4|
-|外商ㄧ般|5|
-|上市上櫃|16|
+|4|外商資訊|
+|5|外商ㄧ般|
+|16|上市上櫃|
 
 # 所有篩選條件 - 福利制度
 ## [label](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#label)
@@ -482,10 +482,10 @@
 標籤符合標準
 
 資料型態：數字代碼（int code）
-||代碼（單選）|
+| 代碼（單選）|  |
 |:-:|:-:|
-|所選福利全部包含|1|
-|所選福利全部包含任1項|2|
+|1|所選福利全部包含|
+|2|所選福利全部包含任1項|
 
 # 所有篩選條件 - 排除條件
 
