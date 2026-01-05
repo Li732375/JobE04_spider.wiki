@@ -119,7 +119,7 @@
 
 資料型態：英數編碼（code）
 | 代碼（多選）|  | 搭配 |
-|:-:|:-:|-:|
+|:-:|:-:|:-:|
 |wf1|年終獎金|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
 |wf2|節日獎金/贈品|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
 |wf3|員工旅遊|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
