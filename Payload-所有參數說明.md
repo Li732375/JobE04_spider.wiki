@@ -118,7 +118,7 @@
 福利標籤
 
 資料型態：英數編碼（code）
-| 代碼（多選）|  |  |
+| 代碼（多選）|  | 搭配 |
 |:-:|:-:|-:|
 |wf1|年終獎金|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
 |wf2|節日獎金/贈品|搭配 [labelOperation](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#labelOperation)|
@@ -160,7 +160,7 @@
 排序依據
 
 資料型態：數字代碼（int code）
-| 代碼（單選）|  |  |
+| 代碼（單選）|  | 搭配 |
 |:-:|:-:|:-:|
 |3|經驗|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#asc)|
 |4|學歷|搭配 [asc](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#asc)|
@@ -183,7 +183,7 @@
 工作型態
 
 資料型態：數字代碼（int code）
-| 代碼（單選）|  |  |
+| 代碼（單選）|  | 搭配 |
 |:-:|:-:|:-|
 |0|全部|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wt)、[rostatus](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#rostatus)、[manage](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#manage)|
 |1|全職|搭配 [isnew](https://github.com/Li732375/job104_spider/wiki/#isnew)、[jobexp](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#jobexp)、[s9](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s9)、[wktm](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wktm)、[s5](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#s5)、[wt](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#wt)、[manage](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#manage)|
@@ -294,7 +294,7 @@
 薪資單位
 
 資料型態：字串代碼（string code）
-| 代碼（單選）|  |  |
+| 代碼（單選）|  | 搭配 |
 |:-:|:-:|:-|
 |Y|年|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmax)（選填）|
 |M|月|搭配 [scmin](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmin)、[scstrict](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scstrict)、[scmax](https://github.com/Li732375/job104_spider/wiki/Payload-所有參數說明#scmax)（選填）|
