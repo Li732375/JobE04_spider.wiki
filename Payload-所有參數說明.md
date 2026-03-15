@@ -57,8 +57,8 @@
 資料型態：字串代碼（string code）
 | 代碼（單選）|  | 示意圖 |
 |:-:|:-:|:-:|
-|s|摘要（summary）|![摘要模式介面圖](https://github.com/Li732375/Job104_spider/blob/main/images/summary_mode.png)|
-|l|列表（list）|![列表模式介面圖](https://github.com/Li732375/Job104_spider/blob/main/images/list_mode.png)|
+|s|摘要（summary）|![摘要模式介面圖](https://github.com/Li732375/Job104_spider/blob/main/wiki_images/summary_mode.png)|
+|l|列表（list）|![列表模式介面圖](https://github.com/Li732375/Job104_spider/blob/main/wiki_images/list_mode.png)|
 
 ## page
 該批資料當前頁數
